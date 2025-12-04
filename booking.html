@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <tittle>Book A Room</tittle>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h2>Book A Room</h2>
+
+            <nav>
+        <a href="rooms.html">Manage Rooms</a>
+        <a href="booking.html">Booking</a>
+        <a href="index.html">Logout</a>
+        </nav>
+
+
+            <!--Calendar/Booking-->
+            <section class ="card">
+                <label>Select Date</label>
+                <input type="date" id="date">
+
+                <label>Select Room Type:</label>
+                <select id="roomType">
+                    <option value="single">Single</option>
+                    <option value="double">Double</option>
+                    <option value="suite">Suite</option>
+                </select>
+
+                <button id="checkBtn">Check Availability</button>
+            </section>
+
+            <!--Available Rooms-->
+            <section class="card">
+                <h3>Available Rooms</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Room Number</th>
+                            <th>Room Type</th>
+                            <th>Price per Night</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="availableRoomsTableBody">
+                        <!-- Dynamic content will be inserted here -->
+                    </tbody>
+                </table>
+        </div>
+
+        <script src="app.js"></script>
+    </body>
+</html>

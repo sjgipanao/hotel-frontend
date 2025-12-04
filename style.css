@@ -1,0 +1,114 @@
+/* --- Global Styles --- */
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #6a89cc, #b8e994);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+/* --- Main Container --- */
+.container {
+    width: 90%;
+    max-width: 900px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.2);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+/* Section Headers */
+section h2 {
+    background: #2c3e50;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+    font-size: 14px;
+}
+
+/* Buttons */
+button {
+    padding: 10px 16px;
+    font-size: 14px;
+    border: none;
+    background: #3c6382;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #0a3d62;
+}
+
+/* Room List */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background: #f7f7f7;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 8px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #60a3bc;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Action Buttons */
+.room-actions button {
+    margin-left: 6px;
+    background: #60a3bc;
+}
+
+.room-actions button:hover {
+    background: #3c6382;
+}
+
+/* Success / Error Messages */
+p {
+    font-size: 14px;
+    padding: 8px 0;
+    color: #2c3e50;
+}
+
+/* Small centered box for Login/Register */
+.small-box {
+    max-width: 400px;
+    margin: auto;
+}
+
+/* Reusable card for sections */
+.card {
+    background: #f7f7f7;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
