@@ -23,7 +23,7 @@ registerForm.addEventListener('submit', async (e) => {
     const password = document.getElementById('password').value;
 
     try {
-        const response = await fetch('https://hotel-management-rest-api-rf9a.vercel.app/S', {
+        const response = await fetch('https://hotel-management-rest-api.up.railway.app/', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -44,7 +44,7 @@ loginForm.addEventListener('submit', async (e) => {
     const password = document.getElementById('loginPassword').value;
 
     try {
-        const response = await fetch('https://hotel-management-rest-api-rf9a.vercel.app/', {
+        const response = await fetch('https:hotel-management-rest-api.up.railway.app/', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -72,7 +72,7 @@ loadRoomsBtn.addEventListener('click', async () => {
     }
 
     try {
-        const response = await fetch('https://hotel-management-rest-api-rf9a.vercel.app/', {
+        const response = await fetch('https://hotel-management-rest-api.up.railway.app/', {
             headers: {'Authorization': `Bearer ${authToken}` },
         });
         const rooms = await response.json();
@@ -124,7 +124,7 @@ loadRoomsBtn.addEventListener('click', async () => {
         const type = document.getElementById('roomType').value;
         const price = document.getElementById('roomPrice').value;
 
-        const response = await fetch('https://hotel-management-rest-api-rf9a.vercel.app/', {
+        const response = await fetch('https://hotel-management-rest-api.up.railway.app/', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',
@@ -146,7 +146,7 @@ loadRoomsBtn.addEventListener('click', async () => {
     if (!newType) return;
 
     try {
-        const response = await fetch(`https://hotel-management-rest-api-rf9a.vercel.app/rooms/${roomId}`, {
+        const response = await fetch(`https://hotel-management-rest-api.up.railway.app/rooms/${roomId}`, {
             method: 'PUT',
             headers: {
                 'Content-Type': 'application/json',
@@ -163,7 +163,7 @@ loadRoomsBtn.addEventListener('click', async () => {
     // Delete Room
     async function deleteRoom(roomId) {
     try {
-        const response = await fetch(`https://hotel-management-rest-api-rf9a.vercel.app/rooms/${roomId}`, {
+        const response = await fetch(`https://hotel-management-rest-api.up.railway.app/rooms/${roomId}`, {
             method: 'DELETE',
             headers: { 'Authorization': `Bearer ${authToken}` },
         });
@@ -176,7 +176,7 @@ loadRoomsBtn.addEventListener('click', async () => {
     // Toggle Room Status
     async function toggleRoomStatus(roomId, newStatus) {
     try {
-        const response = await fetch(`https://hotel-management-rest-api-rf9a.vercel.app//rooms/${roomId}/status`, {
+        const response = await fetch(`https://hotel-management-rest-api.up.railway.app/rooms/${roomId}/status`, {
             method: 'PATCH',
             headers: {
                 'Content-Type': 'application/json',
